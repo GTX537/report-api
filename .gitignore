@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.ide
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+
+# Rider
+.idea/
+
+# Dotnet
+*.db
+*.log
+
+# Local appsettings
+appsettings.Development.json
+
+# JetBrains
+*.iml
+
+# Ignore Visual Studio index files
+.vs/**/FileContentIndex
